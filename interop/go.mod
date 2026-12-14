@@ -10,7 +10,7 @@ replace github.com/JonasBorgesLM/tally => ../
 
 require (
 	github.com/JonasBorgesLM/tally v0.0.0-00010101000000-000000000000
-	golang.org/x/mod v0.43.0
+	golang.org/x/mod v0.44.0
 )
 
 require (
